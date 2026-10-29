@@ -1,0 +1,30 @@
+ESP32 által vezérelt távirányítós autó
+
+Bekötés:
+  -  Motorvezérlő: TB6612FNGM A motor: Hátsó kerék; B motor: Kormány
+      VM: 5V
+      VCC: 5V
+      GND: GND
+      STBY: GPIO4
+
+      AO1: Motor-
+      AO2: Motor+
+      AIN1: GPIO6
+      AIN2: GPIO7
+      PWMA: GPIO5
+
+      BO1: Motor-
+      BO2: Motor+
+      BIN1: GPIO8
+      BIN2: GPIO18
+      PWMB: GPIO3
+
+
+
+
+
+
+  - Potenciométer: Kormánymotor elfordulásának ellenőrzése
+      Fehér: GND
+      Kék: GPIO16
+      Barna: 3V3

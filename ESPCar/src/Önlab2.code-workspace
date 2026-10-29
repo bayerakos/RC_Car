@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "ESPCar",
+			"path": "../ESPCar"
+		},
+		{
+			"name": "ESPCar",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
