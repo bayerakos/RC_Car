@@ -44,13 +44,13 @@ void stopSteering() {
 void moveForward() {
     digitalWrite(AIN1, HIGH);
     digitalWrite(AIN2, LOW);
-    analogWrite(PWMA, 200);
+    analogWrite(PWMA, 220);
 }
 
 void moveBackward() {
     digitalWrite(AIN1, LOW);
     digitalWrite(AIN2, HIGH);
-    analogWrite(PWMA, 200);
+    analogWrite(PWMA, 220);
 }
 
 void stopDrive() {
