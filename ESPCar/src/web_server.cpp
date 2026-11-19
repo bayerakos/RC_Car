@@ -170,9 +170,11 @@ void webSocketEvent(uint8_t num, WStype_t type, uint8_t * payload, size_t length
         // Hajtás
         if (msg == "forward_on") {
             moveForward();
+            Serial.println("Forward");
         } 
         else if (msg == "backward_on") {
             moveBackward();
+            Serial.println("Backward");
         } 
         else if (msg == "forward_off" || msg == "backward_off") {
             stopDrive();
@@ -185,6 +187,7 @@ void webSocketEvent(uint8_t num, WStype_t type, uint8_t * payload, size_t length
                 digitalWrite(BIN1, HIGH);
                 digitalWrite(BIN2, LOW);
                 analogWrite(PWMB, 160);
+                Serial.println("Left");
             }
         } 
         else if (msg == "right_on") {
@@ -193,6 +196,7 @@ void webSocketEvent(uint8_t num, WStype_t type, uint8_t * payload, size_t length
                 digitalWrite(BIN1, LOW);
                 digitalWrite(BIN2, HIGH);
                 analogWrite(PWMB, 160);
+                Serial.println("Right");
             }
         } 
         else if (msg == "left_off" || msg == "right_off") {

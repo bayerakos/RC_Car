@@ -45,12 +45,14 @@ void moveForward() {
     digitalWrite(AIN1, HIGH);
     digitalWrite(AIN2, LOW);
     analogWrite(PWMA, 220);
+    Serial.println("Motor előre fut");
 }
 
 void moveBackward() {
     digitalWrite(AIN1, LOW);
     digitalWrite(AIN2, HIGH);
     analogWrite(PWMA, 220);
+    Serial.println("Motor hátra fut");
 }
 
 void stopDrive() {
