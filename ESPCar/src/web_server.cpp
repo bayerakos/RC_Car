@@ -31,17 +31,16 @@ const char WEB_PAGE[] PROGMEM = R"rawliteral(
     }
     /* Kamera keret */
     .camera-container {
-      width: 100%;
-      height: 55vh;
-      background: #000;
-      border: 3px solid #333;
-      border-radius: 12px;
+      width: fit-content;
+      max-width: 90vw;
+      height: 55vh; 
+      margin: 10px auto;
+      background-color: #000;
+      border-radius: 8px;
+      overflow: hidden;
       display: flex;
       justify-content: center;
       align-items: center;
-      position: relative;
-      overflow: hidden;
-      margin-bottom: 10px;
     }
     .camera-placeholder {
       color: #7f8fa6;
@@ -103,10 +102,7 @@ const char WEB_PAGE[] PROGMEM = R"rawliteral(
 
   <!--Kamera kép keret -->
   <div class="camera-container">
-    <!-- z ESP32-CAM stream, pl: <img src="http://<IP>/stream" class="camera-feed"> -->
-    <div class="camera-placeholder">
-      Kamera Helye<br><span style="font-size: 12px; color:#535c68;">(ESP32-CAM MJPEG Stream)</span>
-    </div>
+    <img src="http://192.168.4.50/stream" style="height:100%; width:auto; display:block;" alt="Kamera">
   </div>
 
   <!-- Alatta: Vezérlők  -->
